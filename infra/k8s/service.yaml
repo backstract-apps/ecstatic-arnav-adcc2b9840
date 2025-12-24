@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: ecstatic-arnav-adcc2b9840-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: ecstatic-arnav-adcc2b9840
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
